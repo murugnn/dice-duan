@@ -1,0 +1,1 @@
+/usr/bin/c++ -O3 -march=native -DNDEBUG -Wl,--dependency-file=CMakeFiles/dice_analyzer.dir/link.d CMakeFiles/dice_analyzer.dir/src/cpp/main.cpp.o -o dice_analyzer

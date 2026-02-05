@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/cerelac/dice_duan/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
