@@ -123,8 +123,8 @@ class DiCEVisualizer:
         top_n = self.dice_df.head(n)
         
         # Prepare data for heatmap
-        data = top_n[['betweenness_normal', 'betweenness_tumor',
-                     'eigenvector_normal', 'eigenvector_tumor']].T
+        data = top_n[['betweenness_norm', 'betweenness_tumor',
+                      'eigenvector_norm', 'eigenvector_tumor']].T
         data.columns = top_n['gene']
         
         fig, ax = plt.subplots(figsize=(16, 4))
